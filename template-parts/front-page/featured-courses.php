@@ -29,6 +29,9 @@ if ( $minhaz_lms_course_query instanceof WP_Query && $minhaz_lms_course_query->h
 }
 
 wp_reset_postdata();
+
+// Record the IDs rendered above so later front-page sections can exclude them.
+$GLOBALS['minhaz_lms_front_page_rendered_ids'] = wp_list_pluck( $minhaz_lms_course_items, 'id' );
 ?>
 <section class="front-page-section front-page-courses" aria-labelledby="featured-courses-title">
 	<div class="content-area">

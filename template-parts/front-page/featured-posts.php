@@ -5,12 +5,18 @@
  * @package Minhaz_LMS
  */
 
+// Skip any posts already rendered by the featured courses section above.
+$minhaz_lms_excluded_posts = isset( $GLOBALS['minhaz_lms_front_page_rendered_ids'] ) && is_array( $GLOBALS['minhaz_lms_front_page_rendered_ids'] )
+	? array_map( 'absint', $GLOBALS['minhaz_lms_front_page_rendered_ids'] )
+	: array();
+
 $minhaz_lms_featured_posts = new WP_Query(
 	array(
 		'post_type'           => 'post',
 		'posts_per_page'      => 3,
 		'ignore_sticky_posts' => false,
 		'no_found_rows'       => true,
+		'post__not_in'        => $minhaz_lms_excluded_posts,
 	)
 );
 
