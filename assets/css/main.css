@@ -85,6 +85,8 @@ button { cursor: pointer; }
 .archive-header { max-width: var(--minhaz-lms-reading-width); padding-bottom: var(--minhaz-lms-space-lg); border-bottom: 1px solid var(--minhaz-lms-color-border); }
 .entry-card { display: grid; height: 100%; gap: var(--minhaz-lms-space-md); padding: var(--minhaz-lms-space-md); border: 1px solid var(--minhaz-lms-color-border); border-radius: var(--minhaz-lms-radius-md); background: var(--minhaz-lms-color-surface); box-shadow: var(--minhaz-lms-shadow-sm); transition: transform .2s ease, box-shadow .2s ease; }
 .entry-card:hover { transform: translateY(-3px); box-shadow: var(--minhaz-lms-shadow-md); }
+.site-content > .entry-card { height: auto; }
+.site-content > .entry-card .entry-summary { overflow-wrap: break-word; overflow-wrap: anywhere; }
 .entry-card__thumbnail, .entry-thumbnail { display: block; margin: 0; overflow: hidden; border-radius: calc(var(--minhaz-lms-radius-md) - .25rem); }
 .entry-card__thumbnail img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .25s ease; }
 .entry-card:hover .entry-card__thumbnail img { transform: scale(1.025); }
@@ -299,10 +301,16 @@ button { cursor: pointer; }
 	.minhaz-lms-primary-menu.is-open { position: static; display: block; min-width: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
 	.minhaz-lms-primary-menu ul, .footer-menu { flex-direction: row; flex-wrap: wrap; align-items: center; }
 	.minhaz-lms-primary-menu .menu, .minhaz-lms-primary-menu .menu-item { display: flex; align-items: center; }
-	.content-area--with-sidebar { grid-template-columns: minmax(0, 1fr) minmax(16rem, 19rem); }
+	.content-area--with-sidebar { grid-template-columns: minmax(0, 1fr); grid-auto-columns: minmax(16rem, 19rem); }
+	.content-area--with-sidebar > .widget-area { grid-row: 1; grid-column: 2; }
 	.entry-card { grid-template-columns: minmax(13rem, 18rem) minmax(0, 1fr); align-items: start; }
 	.entry-card__thumbnail { height: 100%; }
 	.entry-card__thumbnail img { height: 100%; min-height: 12rem; }
+	.site-content > .entry-card .entry-card__thumbnail { height: auto; }
+	.site-content > .entry-card .entry-card__thumbnail img { height: auto; min-height: 0; }
+	.site-content > .entry-card { grid-template-columns: minmax(0, 1fr); }
+	.site-content > .entry-card.has-post-thumbnail { grid-template-columns: minmax(13rem, 18rem) minmax(0, 1fr); }
+	.site-content > .entry-card.has-post-thumbnail > .entry-header, .site-content > .entry-card.has-post-thumbnail > .entry-summary { grid-column: 2; }
 	.course-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 	.featured-posts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 	.featured-posts-grid .entry-card { display: block; height: auto; min-height: 0; }
