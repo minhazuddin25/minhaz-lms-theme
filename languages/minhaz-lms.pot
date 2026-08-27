@@ -1,4 +1,4 @@
-# Copyright (C) 2024 Minhaz LMS
+# Copyright (C) 2024-2026 Minhaz Uddin
 # This file is distributed under the same license as the Minhaz LMS package.
 msgid ""
 msgstr ""
