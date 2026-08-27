@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MINHAZ_LMS_VERSION', '0.1.0' );
+define( 'MINHAZ_LMS_VERSION', '0.1.1' );
 define( 'MINHAZ_LMS_DIR', get_template_directory() );
 define( 'MINHAZ_LMS_URI', get_template_directory_uri() );
 
