@@ -52,7 +52,7 @@ function minhaz_lms_customize_register( $wp_customize ) {
 			$minhaz_lms_setting,
 			array(
 				'default'           => $minhaz_lms_setting_args['default'],
-				'sanitize_callback' => 'sanitize_textarea_field',
+				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
 		$wp_customize->add_control(
@@ -60,7 +60,7 @@ function minhaz_lms_customize_register( $wp_customize ) {
 			array(
 				'label'   => $minhaz_lms_setting_args['label'],
 				'section' => 'minhaz_lms_hero',
-				'type'    => 'textarea',
+				'type'    => 'text',
 			)
 		);
 	}
@@ -158,7 +158,7 @@ function minhaz_lms_customize_register( $wp_customize ) {
 		$wp_customize->add_setting(
 			$minhaz_lms_setting,
 			array(
-				'sanitize_callback' => 'sanitize_textarea_field',
+				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
 		$wp_customize->add_control(
@@ -166,7 +166,7 @@ function minhaz_lms_customize_register( $wp_customize ) {
 			array(
 				'label'   => $minhaz_lms_label,
 				'section' => 'minhaz_lms_testimonial',
-				'type'    => 'textarea',
+				'type'    => 'text',
 			)
 		);
 	}
@@ -193,7 +193,7 @@ function minhaz_lms_customize_register( $wp_customize ) {
 			$minhaz_lms_setting,
 			array(
 				'default'           => $minhaz_lms_setting_args['default'],
-				'sanitize_callback' => 'sanitize_textarea_field',
+				'sanitize_callback' => 'sanitize_text_field',
 			)
 		);
 		$wp_customize->add_control(
@@ -201,7 +201,7 @@ function minhaz_lms_customize_register( $wp_customize ) {
 			array(
 				'label'   => $minhaz_lms_setting_args['label'],
 				'section' => 'minhaz_lms_final_cta',
-				'type'    => 'textarea',
+				'type'    => 'text',
 			)
 		);
 	}

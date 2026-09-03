@@ -2,17 +2,18 @@
 # This file is distributed under the same license as the Minhaz LMS package.
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
 "Project-Id-Version: Minhaz LMS 0.1.1\n"
-"Report-Msgid-Bugs-To: https://example.com\n"
-"POT-Creation-Date: 2024-08-16 00:00:00+0000\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/minhaz-lms/\n"
+"POT-Creation-Date: 2026-08-27T11:16:29+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: minhaz-lms\n"
 
 #: 404.php:11
 msgid "Page not found"
@@ -21,6 +22,13 @@ msgstr ""
 #: 404.php:12
 msgid "The page you requested could not be found. Try a search instead."
 msgstr ""
+
+#: comments.php:17
+msgctxt "comments title"
+msgid "One comment"
+msgid_plural "%1$s comments"
+msgstr[0] ""
+msgstr[1] ""
 
 #: comments.php:28
 msgid "Comments are closed."
@@ -60,11 +68,15 @@ msgid_plural "Categories"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/course-single.php:126, inc/course-single.php:140, inc/course-single.php:151
+#: inc/course-single.php:126
+#: inc/course-single.php:140
+#: inc/course-single.php:151
 msgid "No reviews yet"
 msgstr ""
 
 #: inc/course-single.php:151
+#: single-course.php:73
+#, php-format
 msgid "%s review"
 msgid_plural "%s reviews"
 msgstr[0] ""
@@ -87,6 +99,7 @@ msgid "Hero eyebrow"
 msgstr ""
 
 #: inc/customizer.php:38
+#: template-parts/front-page/hero.php:9
 msgid "LEARN WITHOUT LIMITS"
 msgstr ""
 
@@ -95,6 +108,7 @@ msgid "Hero heading"
 msgstr ""
 
 #: inc/customizer.php:42
+#: template-parts/front-page/hero.php:10
 msgid "Learn. Grow. Succeed."
 msgstr ""
 
@@ -103,6 +117,7 @@ msgid "Hero description"
 msgstr ""
 
 #: inc/customizer.php:46
+#: template-parts/front-page/hero.php:11
 msgid "Build your skills with professional online courses designed to help you learn faster and achieve more."
 msgstr ""
 
@@ -123,6 +138,7 @@ msgid "Primary CTA label"
 msgstr ""
 
 #: inc/customizer.php:98
+#: inc/homepage.php:28
 msgid "Explore Courses"
 msgstr ""
 
@@ -131,6 +147,7 @@ msgid "Secondary CTA label"
 msgstr ""
 
 #: inc/customizer.php:102
+#: inc/homepage.php:28
 msgid "Get Started"
 msgstr ""
 
@@ -163,6 +180,7 @@ msgid "Final CTA heading"
 msgstr ""
 
 #: inc/customizer.php:184
+#: template-parts/front-page/final-cta.php:8
 msgid "Ready for your next learning step?"
 msgstr ""
 
@@ -171,19 +189,8 @@ msgid "Final CTA description"
 msgstr ""
 
 #: inc/customizer.php:188
+#: template-parts/front-page/final-cta.php:9
 msgid "Choose a clear next step for your visitors and guide them to the right destination."
-msgstr ""
-
-#: inc/homepage.php:28
-msgid "View course"
-msgstr ""
-
-#: inc/homepage.php:28
-msgid "Explore Courses"
-msgstr ""
-
-#: inc/homepage.php:28
-msgid "Get Started"
 msgstr ""
 
 #: inc/homepage.php:62
@@ -198,7 +205,9 @@ msgstr ""
 msgid "Approved comments"
 msgstr ""
 
-#: inc/homepage.php:232, inc/homepage.php:244, inc/homepage.php:247
+#: inc/homepage.php:232
+#: inc/homepage.php:244
+#: inc/homepage.php:247
 msgid "Free"
 msgstr ""
 
@@ -246,7 +255,9 @@ msgstr ""
 msgid "Widgets displayed in the site footer."
 msgstr ""
 
+#. translators: %s: Post publication date.
 #: inc/template-tags.php:28
+#, php-format
 msgid "Published %s"
 msgstr ""
 
@@ -255,6 +266,7 @@ msgid "Latest posts"
 msgstr ""
 
 #: patterns/featured-content.php:12
+#: template-parts/front-page/featured-posts.php:28
 msgid "Featured learning content"
 msgstr ""
 
@@ -266,8 +278,28 @@ msgstr ""
 msgid "Add a clear next step"
 msgstr ""
 
+#: patterns/final-cta.php:11
+msgid "Replace this text and add a destination to the button below."
+msgstr ""
+
+#: patterns/final-cta.php:11
+msgid "Choose a destination"
+msgstr ""
+
 #: patterns/instructor-profile.php:11
 msgid "Meet your educator"
+msgstr ""
+
+#: patterns/instructor-profile.php:11
+msgid "Add an instructor or author name"
+msgstr ""
+
+#: patterns/instructor-profile.php:11
+msgid "Replace this placeholder with an accurate introduction to the person featured here."
+msgstr ""
+
+#: patterns/instructor-profile.php:11
+msgid "Replace this placeholder with an Image block from the Media Library."
 msgstr ""
 
 #: patterns/learning-benefits.php:13
@@ -275,11 +307,15 @@ msgid "Why learners choose this space"
 msgstr ""
 
 #: patterns/learning-benefits.php:14
+#: patterns/learning-benefits.php:14
+#: patterns/learning-benefits.php:14
 msgid "Add a benefit"
 msgstr ""
 
 #: patterns/learning-benefits.php:14
-msgid "Describe why your learner chose this learning path."
+#: patterns/learning-benefits.php:14
+#: patterns/learning-benefits.php:14
+msgid "Describe a meaningful learning benefit in your own words."
 msgstr ""
 
 #: patterns/testimonial.php:11
@@ -287,7 +323,7 @@ msgid "Replace this placeholder with a real, permissioned learner or client test
 msgstr ""
 
 #: patterns/testimonial.php:11
-msgid "Add the person's name and role"
+msgid "Add the person’s name and role"
 msgstr ""
 
 #: patterns/topic-categories.php:12
@@ -299,6 +335,7 @@ msgid "Use your existing WordPress categories to help visitors find relevant con
 msgstr ""
 
 #: search.php:12
+#, php-format
 msgid "Search results for: %s"
 msgstr ""
 
@@ -315,18 +352,13 @@ msgid "Home"
 msgstr ""
 
 #: single-course.php:43
+#: template-parts/archive/course-archive.php:54
 msgid "Courses"
 msgstr ""
 
 #: single-course.php:64
 msgid "Course rating"
 msgstr ""
-
-#: single-course.php:73
-msgid "%s review"
-msgid_plural "%s reviews"
-msgstr[0] ""
-msgstr[1] ""
 
 #: single-course.php:122
 msgid "Course details"
@@ -341,27 +373,29 @@ msgid "Continue learning"
 msgstr ""
 
 #: single-course.php:183
-msgid "Related courses"
-msgstr ""
-
 #: single-course.php:185
 msgid "Related courses"
 msgstr ""
 
 #: single-course.php:191
+#: template-parts/archive/course-archive.php:79
+#: template-parts/front-page/featured-courses.php:47
+#, php-format
 msgid "View course: %s"
 msgstr ""
 
 #: single-course.php:196
+#: template-parts/archive/course-archive.php:84
+#: template-parts/front-page/featured-courses.php:52
+#, php-format
 msgid "Rated %s out of 5"
 msgstr ""
 
 #: single-course.php:202
+#: template-parts/archive/course-archive.php:92
+#: template-parts/front-page/featured-courses.php:60
+#, php-format
 msgid "By %s"
-msgstr ""
-
-#: template-parts/archive/course-archive.php:54
-msgid "Courses"
 msgstr ""
 
 #: template-parts/archive/course-archive.php:60
@@ -374,18 +408,6 @@ msgstr ""
 
 #: template-parts/archive/course-archive.php:76
 msgid "Course archive"
-msgstr ""
-
-#: template-parts/archive/course-archive.php:79
-msgid "View course: %s"
-msgstr ""
-
-#: template-parts/archive/course-archive.php:84
-msgid "Rated %s out of 5"
-msgstr ""
-
-#: template-parts/archive/course-archive.php:92
-msgid "By %s"
 msgstr ""
 
 #: template-parts/archive/course-archive.php:105
@@ -429,10 +451,8 @@ msgid "There is no content to display yet."
 msgstr ""
 
 #: template-parts/content/content-page.php:12
-msgid "Page"
-msgstr ""
-
 #: template-parts/content/content-single.php:18
+#: template-parts/front-page/content.php:16
 msgid "Page"
 msgstr ""
 
@@ -448,16 +468,12 @@ msgstr ""
 msgid "Built for learning."
 msgstr ""
 
-#: template-parts/front-page/content.php:16
-msgid "Page"
-msgstr ""
-
 #: template-parts/front-page/featured-author.php:17
 msgid "From our authors"
 msgstr ""
 
 #: template-parts/front-page/featured-author.php:22
-msgid "This author's published WordPress content is featured throughout the site."
+msgid "This author’s published WordPress content is featured throughout the site."
 msgstr ""
 
 #: template-parts/front-page/featured-author.php:24
@@ -472,109 +488,42 @@ msgstr ""
 msgid "Publish a WordPress post to feature its real author in this section."
 msgstr ""
 
-#: template-parts/front-page/featured-courses.php:36
+#: template-parts/front-page/featured-courses.php:39
 msgid "Popular courses"
 msgstr ""
 
-#: template-parts/front-page/featured-courses.php:37
+#: template-parts/front-page/featured-courses.php:40
 msgid "Explore our latest learning tracks"
 msgstr ""
 
-#: template-parts/front-page/featured-courses.php:41
+#: template-parts/front-page/featured-courses.php:44
 msgid "Featured courses"
 msgstr ""
 
-#: template-parts/front-page/featured-courses.php:44
-msgid "View course: %s"
-msgstr ""
-
-#: template-parts/front-page/featured-courses.php:49
-msgid "Rated %s out of 5"
-msgstr ""
-
-#: template-parts/front-page/featured-courses.php:57
-msgid "By %s"
-msgstr ""
-
-#: template-parts/front-page/featured-courses.php:67
+#: template-parts/front-page/featured-courses.php:70
 msgid "Your featured courses will appear here."
 msgstr ""
 
-#: template-parts/front-page/featured-courses.php:69
+#: template-parts/front-page/featured-courses.php:72
 msgid "Publish WordPress posts to populate this course-ready section."
 msgstr ""
 
-#: template-parts/front-page/featured-courses.php:71
+#: template-parts/front-page/featured-courses.php:74
 msgid "No published Tutor LMS courses are available yet."
 msgstr ""
 
-#: template-parts/front-page/featured-posts.php:21
+#: template-parts/front-page/featured-posts.php:27
 msgid "From the journal"
 msgstr ""
 
-#: template-parts/front-page/featured-posts.php:22
-msgid "Featured learning content"
-msgstr ""
-
-#: template-parts/front-page/featured-posts.php:32
+#: template-parts/front-page/featured-posts.php:38
 msgid "Your featured learning content will appear here."
 msgstr ""
 
-#: template-parts/front-page/featured-posts.php:33
+#: template-parts/front-page/featured-posts.php:39
 msgid "Publish WordPress posts to begin building this section with your own content."
 msgstr ""
 
-#: template-parts/front-page/final-cta.php:8
-msgid "Ready for your next learning step?"
-msgstr ""
-
-#: template-parts/front-page/final-cta.php:9
-msgid "Choose a clear next step for your visitors and guide them to the right destination."
-msgstr ""
-
-#: template-parts/front-page/hero.php:9
-msgid "LEARN WITHOUT LIMITS"
-msgstr ""
-
-#: template-parts/front-page/hero.php:10
-msgid "Learn. Grow. Succeed."
-msgstr ""
-
-#: template-parts/front-page/hero.php:11
-msgid "Build your skills with professional online courses designed to help you learn faster and achieve more."
-msgstr ""
-
-#: template-parts/front-page/learning-benefits.php:10
-msgid "Thoughtful learning paths"
-msgstr ""
-
-#: template-parts/front-page/learning-benefits.php:11
-msgid "Organize your own content into clear, purposeful journeys for visitors."
-msgstr ""
-
-#: template-parts/front-page/learning-benefits.php:14
-msgid "Focused knowledge"
-msgstr ""
-
-#: template-parts/front-page/learning-benefits.php:15
-msgid "Share useful articles and resources in a calm, distraction-free reading experience."
-msgstr ""
-
-#: template-parts/front-page/learning-benefits.php:18
-msgid "Built to grow with you"
-msgstr ""
-
-#: template-parts/front-page/learning-benefits.php:19
-msgid "Start with native WordPress content and extend your learning platform when you are ready."
-msgstr ""
-
-#: template-parts/front-page/learning-benefits.php:26
-msgid "Made for meaningful progress"
-msgstr ""
-
-#: template-parts/front-page/learning-benefits.php:27
-msgid "A stronger learning experience starts here"
-msgstr ""
 
 #: template-parts/front-page/testimonial.php:15
 msgid "Shared experience"

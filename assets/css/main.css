@@ -123,7 +123,7 @@ button { cursor: pointer; }
 .front-page-hero__placeholder span:nth-child(1) { top: 19%; left: 15%; width: 46%; height: 1.25rem; }
 .front-page-hero__placeholder span:nth-child(2) { top: 32%; left: 15%; width: 64%; height: .75rem; }
 .front-page-hero__placeholder span:nth-child(3) { bottom: 18%; right: 14%; width: 38%; height: 7rem; border: .65rem solid rgb(255 255 255 / 92%); background: transparent; }
-.front-page-content { padding-top: var(--minhaz-lms-space-xl); }
+.front-page-content { padding-top: 0; }
 .front-page-section { padding-block: var(--minhaz-lms-space-xl); }
 .front-page-section + .front-page-section { padding-top: 0; }
 .front-page-featured-posts { background: var(--minhaz-lms-color-surface-soft); }
@@ -245,7 +245,7 @@ button { cursor: pointer; }
 .final-cta__panel .section-heading__title { color: #fff; }
 .final-cta__panel .front-page-hero__actions { justify-content: center; }
 
-.minhaz-lms-pattern-section { padding-block: var(--wp--preset--spacing--xl, var(--minhaz-lms-space-xl)); }
+.minhaz-lms-pattern-section { padding-block: var(--minhaz-lms-space-lg); }
 .minhaz-lms-pattern-section .wp-block-column { padding: var(--minhaz-lms-space-md); border: 1px solid var(--minhaz-lms-color-border); border-radius: var(--minhaz-lms-radius-md); background: var(--minhaz-lms-color-surface); box-shadow: var(--minhaz-lms-shadow-sm); }
 .minhaz-lms-pattern-section .wp-block-column > :first-child { margin-top: 0; }
 .minhaz-lms-category-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: var(--minhaz-lms-space-xs); padding: 0; list-style: none; }

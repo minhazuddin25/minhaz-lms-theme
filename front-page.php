@@ -19,14 +19,13 @@ if ( is_page() && have_posts() ) {
 ?>
 	<?php get_template_part( 'template-parts/front-page/hero' ); ?>
 	<?php get_template_part( 'template-parts/front-page/trust-statistics' ); ?>
-	<?php get_template_part( 'template-parts/front-page/learning-benefits' ); ?>
+<?php if ( is_page() ) : ?>
+     <?php get_template_part( 'template-parts/front-page/content' ); ?>
+<?php endif; ?>
 	<?php get_template_part( 'template-parts/front-page/featured-courses' ); ?>
 	<?php get_template_part( 'template-parts/front-page/featured-posts' ); ?>
 	<?php get_template_part( 'template-parts/front-page/topic-categories' ); ?>
 	<?php get_template_part( 'template-parts/front-page/featured-author' ); ?>
 	<?php get_template_part( 'template-parts/front-page/testimonial' ); ?>
 	<?php get_template_part( 'template-parts/front-page/final-cta' ); ?>
-<?php if ( is_page() ) : ?>
-	<?php get_template_part( 'template-parts/front-page/content' ); ?>
-<?php endif; ?>
 <?php get_footer(); ?>
